@@ -1,0 +1,74 @@
+/* ============================================================
+ * 文件职责：HIS 药品管理系统全局主题样式
+ * 功能说明：
+ *   1. 定义医疗蓝绿色系的 CSS 变量（主色、背景、文字、边框等）
+ *   2. 覆盖 Element Plus 的主题变量，使组件风格与系统主题一致
+ *   3. 提供全局基础样式重置（html/body/#app 高度、字体）
+ *   4. 定义统一的业务组件样式类（卡片、页头、工具栏、分页、表格）
+ *   所有业务页面统一使用这些类名以保持视觉一致
+ * ============================================================ */
+
+/* ---------- 业务主题变量 ---------- */
+:root {
+  /* 主色：医疗蓝绿 */
+  --his-primary: #0e7e6a;
+  --his-primary-light: #e6f4f1;
+  /* 页面背景 */
+  --his-bg: #f5f8f7;
+  /* 文字颜色 */
+  --his-text: #1f2d2a;
+  --his-text-sub: #6b7f7a;
+  /* 边框颜色 */
+  --his-border: #dce8e4;
+  /* 侧边栏深色背景 */
+  --his-sidebar: #0b2f2a;
+  --his-sidebar-active: #0e7e6a;
+}
+
+/* ---------- Element Plus 主题变量覆盖 ---------- */
+:root {
+  /* 主色系列 */
+  --el-color-primary: #0e7e6a;
+  --el-color-primary-light-3: #4aa392;
+  --el-color-primary-light-5: #7cbcb0;
+  --el-color-primary-light-7: #b4d9d2;
+  --el-color-primary-light-8: #d3e9e5;
+  --el-color-primary-light-9: #e6f4f1;
+  --el-color-primary-dark-2: #0b6353;
+  /* 圆角 */
+  --el-border-radius-base: 6px;
+}
+
+/* ---------- 全局基础样式 ---------- */
+html, body, #app { height: 100%; margin: 0; }
+body {
+  background: var(--his-bg);
+  color: var(--his-text);
+  font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+}
+
+/* ---------- 统一卡片样式 ---------- */
+.his-card {
+  background: #fff;
+  border: 1px solid var(--his-border);
+  border-radius: 10px;
+  padding: 18px 20px;
+  box-shadow: 0 1px 3px rgba(15, 60, 50, 0.05);
+}
+
+/* ---------- 统一页面标题条 ---------- */
+.his-page-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 16px;
+}
+.his-page-header h3 { margin: 0; font-size: 17px; color: var(--his-text); }
+
+/* ---------- 统一工具栏（筛选/搜索/操作按钮区） ---------- */
+.his-toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+
+/* ---------- 统一分页容器 ---------- */
+.his-pager { margin-top: 16px; justify-content: flex-end; }
+
+/* ---------- 表格表头背景微调 ---------- */
+.el-table { --el-table-header-bg-color: #f0f7f5; }
