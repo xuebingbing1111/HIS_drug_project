@@ -1,8 +1,50 @@
 # HIS 药品管理系统 💊🏥
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/) [![FastAPI](https://img.shields.io/badge/FastAPI-green)](https://fastapi.tiangolo.com/) [![Vue 3](https://img.shields.io/badge/Vue-3-brightgreen)](https://vuejs.org/) [![Element Plus](https://img.shields.io/badge/Element-Plus-blue)](https://element-plus.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+
+> **语言 / Language**：[中文](README.md) · [English](README.en.md)
+
 面向医院药库与药房场景的药品管理系统，覆盖药品字典、供应商资质、采购入库、批次库存、请领调拨、库存盘点与智能预警全流程。前后端分离架构，后端 FastAPI 提供 REST API，前端 Vue 3 + Element Plus 构建管理界面，MySQL 存储业务数据。
 
 > **📚 项目说明**：这是一个课程实战项目，按照软件需求规格说明书（SRS）分阶段迭代开发：阶段 1 完成基础档案与用户体系，阶段 2 完成批次库存核心，阶段 3 完成采购域与出入库单据，阶段 4 完成请领调拨、盘点与预警。代码中保留了各阶段的设计注释，便于对照学习业务落地过程。
+
+## 🎬 演示截图
+
+以下截图来自**本地实际运行**（测试数据，无真实患者信息），由 [`frontend9.15/frontend/scripts/capture_screenshots.mjs`](frontend9.15/frontend/scripts/capture_screenshots.mjs) 自动生成，页面数据均来自真实后端接口（非 mock）。按业务模块分组：
+
+### 登录与工作台
+
+| 登录页 | 工作台（预警 + 快捷入口） |
+|:---:|:---:|
+| <img src="docs/screenshots/01-login.png" alt="登录" width="420"> | <img src="docs/screenshots/02-dashboard.png" alt="工作台" width="420"> |
+
+### 药品与基础档案
+
+| 药品字典 | 药品分类 |
+|:---:|:---:|
+| <img src="docs/screenshots/03-drug-list.png" alt="药品字典" width="420"> | <img src="docs/screenshots/04-categories.png" alt="药品分类" width="420"> |
+
+| 库房档案 | 供应商管理 |
+|:---:|:---:|
+| <img src="docs/screenshots/05-warehouses.png" alt="库房档案" width="420"> | <img src="docs/screenshots/06-suppliers.png" alt="供应商" width="420"> |
+
+### 采购管理
+
+| 采购计划 | 采购订单 | 验收入库 |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/07-purchase-plan.png" alt="采购计划" width="300"> | <img src="docs/screenshots/08-purchase-orders.png" alt="采购订单" width="300"> | <img src="docs/screenshots/09-inbound.png" alt="验收入库" width="300"> |
+
+### 库存管理
+
+| 批次库存 | 库存预警 | 请领调拨 |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/10-batches.png" alt="批次库存" width="300"> | <img src="docs/screenshots/11-alerts.png" alt="库存预警" width="300"> | <img src="docs/screenshots/12-applies.png" alt="请领调拨" width="300"> |
+
+### 系统管理
+
+| 用户管理 |
+|:---:|
+| <img src="docs/screenshots/13-users.png" alt="用户管理" width="680"> |
 
 ## ✨ 功能特点
 
@@ -25,7 +67,8 @@
 HIS_drug_project/
 ├── his_drug.sql                          # 数据库脚本（21 张表 + 初始账号与业务数据）
 ├── .gitignore
-├── README.md
+├── README.md / README.en.md              # 本文档（中文 / 英文）
+├── docs/screenshots/                     # README 演示截图（13 张，真实运行）
 ├── drug_backend9.15 new/                 # 后端工程
 │   └── drug_backend/
 │       ├── main.py                       # FastAPI 入口（路由注册、CORS、全局异常处理）
