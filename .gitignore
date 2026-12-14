@@ -31,3 +31,8 @@ logs/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# ===== 截图与本地依赖（README 演示截图流程产生，不入库）=====
+.pylibs/
+docs/screenshots/.capture_sessions.json
+scripts/.capture_sessions.json
